@@ -48,7 +48,8 @@ print()
 
 # TODO：在下面写两行（缩进从行首开始，4 个空格不用管，直接在最外层写）
 
-# pass
+with open("data/repos.json", "w", encoding="utf-8") as f:
+    json.dump(repos, f, ensure_ascii=False, indent=2)
 
 
 # ==========================================================
