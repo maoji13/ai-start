@@ -50,11 +50,10 @@ class Document:
         #           ....
         #
         for ch in self.text:
-    if ch in counts:
-        counts[ch] = counts[ch] + 1
-    else:
-        counts[ch] = 1
-
+            if ch in counts:
+                counts[ch] = counts[ch] + 1
+            else:
+                counts[ch] = 1
 
         return counts
 
